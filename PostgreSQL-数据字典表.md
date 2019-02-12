@@ -1,4 +1,6 @@
+Author:moocbaby
 Date: 2019-2-12
+标签：数据字典表，pg_class，pg_attribute
 -----------------------------------------------------
 # pg_attribute 列信息
 ## attrelid关联 pg_class.oid 

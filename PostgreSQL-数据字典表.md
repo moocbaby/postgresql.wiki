@@ -17,3 +17,9 @@ Date: 2019-2-12
 
 # pg_type 数据类型 
 ## typename 数据类型名
+
+# pg_constraint 约束
+## contype 'p'主键
+## conkey 是一个数组，如{1}或者{1,2},可以用unnest(conkey)函数将数组分开，然后关联pg_attribute.attnum 获取键对应的列
+## conrelid 关联 pg_class.oid
+

@@ -4,8 +4,9 @@ Date: 2019-2-12
 
 -----------------------------------------------------
 # pg_attribute 列信息
-## attrelid关联 pg_class.oid 
-## atttypid关联 pg_type.oid
+## attrelid 表名，关联 pg_class.oid 
+## atttypid 数据类型，关联 pg_type.oid
+## attlen 数据长度，同 pg_type.typlen
 ## attname 列名
 ## attnum 列序号
 ## attnotnull 列是否空，true：not null；false：null
